@@ -1,0 +1,408 @@
+{
+  "Manali": [
+    {
+      "name": "Old Manali café breakfast",
+      "loc": "Old Manali",
+      "cat": "Food",
+      "dur": 1,
+      "cost": 400,
+      "desc": "Slow breakfast of siddu and coffee by the Manalsu stream.",
+      "slot": "M",
+      "setting": "indoor",
+      "ref": "Old Manali café breakfast",
+      "source": "curated",
+      "coords": [
+        32.2517,
+        77.1798
+      ]
+    },
+    {
+      "name": "Hadimba Devi Temple",
+      "loc": "Dhungri forest",
+      "cat": "Culture",
+      "dur": 1,
+      "cost": 50,
+      "desc": "Cedar-forest wooden temple, best before the crowds.",
+      "slot": "M",
+      "setting": "outdoor",
+      "ref": "Hadimba Devi Temple",
+      "source": "curated",
+      "coords": [
+        32.2481,
+        77.18
+      ]
+    },
+    {
+      "name": "Jogini Falls trek",
+      "loc": "Vashisht trail",
+      "cat": "Adventure",
+      "dur": 3,
+      "cost": 200,
+      "desc": "A forest trek to a waterfall. Check trail conditions locally.",
+      "slot": "M",
+      "setting": "outdoor",
+      "ref": "Jogini Falls trek",
+      "source": "curated"
+    },
+    {
+      "name": "Solang Valley paragliding",
+      "loc": "Solang Valley",
+      "cat": "Adventure",
+      "dur": 3,
+      "cost": 2500,
+      "desc": "Consider tandem paragliding if local operators confirm safe conditions and availability.",
+      "slot": "A",
+      "setting": "outdoor",
+      "ref": "Solang Valley paragliding",
+      "source": "curated",
+      "coords": [
+        32.3166,
+        77.1588
+      ]
+    },
+    {
+      "name": "River rafting on the Beas",
+      "loc": "Kullu stretch",
+      "cat": "Adventure",
+      "dur": 2,
+      "cost": 1200,
+      "desc": "Grade II–III rapids with guide and safety gear.",
+      "slot": "A",
+      "setting": "outdoor",
+      "ref": "River rafting on the Beas",
+      "source": "curated"
+    },
+    {
+      "name": "Vashisht hot springs",
+      "loc": "Vashisht",
+      "cat": "Leisure",
+      "dur": 2,
+      "cost": 100,
+      "desc": "Soak in natural springs and visit the village temple.",
+      "slot": "A",
+      "setting": "outdoor",
+      "ref": "Vashisht hot springs",
+      "source": "curated",
+      "coords": [
+        32.264,
+        77.1888
+      ]
+    },
+    {
+      "name": "Mall Road walk & shopping",
+      "loc": "Mall Road",
+      "cat": "Shopping",
+      "dur": 2,
+      "cost": 500,
+      "desc": "Woollens, Kullu shawls and Tibetan trinkets.",
+      "slot": "A",
+      "setting": "both",
+      "ref": "Mall Road walk & shopping",
+      "source": "curated",
+      "coords": [
+        32.2432,
+        77.1892
+      ]
+    },
+    {
+      "name": "Beas riverside sunset",
+      "loc": "Manali",
+      "cat": "Nature",
+      "dur": 1,
+      "cost": 0,
+      "desc": "Golden hour on the riverbank.",
+      "slot": "E",
+      "setting": "outdoor",
+      "ref": "Beas riverside sunset",
+      "source": "curated"
+    },
+    {
+      "name": "Himachali thali dinner",
+      "loc": "Old Manali",
+      "cat": "Food",
+      "dur": 1.5,
+      "cost": 450,
+      "desc": "Dham-style local plate with babru and madra.",
+      "slot": "E",
+      "setting": "indoor",
+      "ref": "Himachali thali dinner",
+      "source": "curated"
+    }
+  ],
+  "Goa": [
+    {
+      "name": "Sunrise at Palolem",
+      "loc": "South Goa",
+      "cat": "Leisure",
+      "dur": 2,
+      "cost": 0,
+      "desc": "Empty beach, chai stalls and kayaks.",
+      "slot": "M",
+      "setting": "outdoor",
+      "ref": "Sunrise at Palolem",
+      "source": "curated",
+      "coords": [
+        15.01,
+        74.0232
+      ]
+    },
+    {
+      "name": "Fort Aguada",
+      "loc": "Candolim",
+      "cat": "Culture",
+      "dur": 1.5,
+      "cost": 50,
+      "desc": "17th-century Portuguese fort and lighthouse.",
+      "slot": "M",
+      "setting": "outdoor",
+      "ref": "Fort Aguada",
+      "source": "curated",
+      "coords": [
+        15.4928,
+        73.7737
+      ]
+    },
+    {
+      "name": "Fontainhas heritage walk",
+      "loc": "Panjim",
+      "cat": "Culture",
+      "dur": 2,
+      "cost": 0,
+      "desc": "Latin Quarter lanes of painted houses and chapels.",
+      "slot": "M",
+      "setting": "both",
+      "ref": "Fontainhas heritage walk",
+      "source": "curated",
+      "coords": [
+        15.4966,
+        73.8318
+      ]
+    },
+    {
+      "name": "Spice plantation tour",
+      "loc": "Ponda",
+      "cat": "Nature",
+      "dur": 3,
+      "cost": 600,
+      "desc": "Explore a spice plantation if tours are available.",
+      "slot": "A",
+      "setting": "outdoor",
+      "ref": "Spice plantation tour",
+      "source": "curated"
+    },
+    {
+      "name": "Beach-shack seafood lunch",
+      "loc": "Baga",
+      "cat": "Food",
+      "dur": 1.5,
+      "cost": 600,
+      "desc": "Fresh catch thali with a sea view.",
+      "slot": "A",
+      "setting": "both",
+      "ref": "Beach-shack seafood lunch",
+      "source": "curated",
+      "coords": [
+        15.5553,
+        73.7517
+      ]
+    },
+    {
+      "name": "Water sports at Calangute",
+      "loc": "Calangute",
+      "cat": "Adventure",
+      "dur": 2,
+      "cost": 1500,
+      "desc": "Jet-ski and banana-boat package.",
+      "slot": "A",
+      "setting": "outdoor",
+      "ref": "Water sports at Calangute",
+      "source": "curated"
+    },
+    {
+      "name": "Anjuna flea market",
+      "loc": "Anjuna",
+      "cat": "Shopping",
+      "dur": 2,
+      "cost": 800,
+      "desc": "Handicrafts and beachwear.",
+      "slot": "A",
+      "setting": "both",
+      "ref": "Anjuna flea market",
+      "source": "curated",
+      "coords": [
+        15.5739,
+        73.7413
+      ]
+    },
+    {
+      "name": "Sunset at Chapora Fort",
+      "loc": "Vagator",
+      "cat": "Nature",
+      "dur": 1,
+      "cost": 0,
+      "desc": "Cliff-top view of the coast.",
+      "slot": "E",
+      "setting": "outdoor",
+      "ref": "Sunset at Chapora Fort",
+      "source": "curated",
+      "coords": [
+        15.605,
+        73.7367
+      ]
+    },
+    {
+      "name": "Mandovi river cruise",
+      "loc": "Panjim",
+      "cat": "Leisure",
+      "dur": 1.5,
+      "cost": 500,
+      "desc": "Evening cruise with folk music.",
+      "slot": "E",
+      "setting": "both",
+      "ref": "Mandovi river cruise",
+      "source": "curated"
+    },
+    {
+      "name": "Panjim café hopping",
+      "loc": "Panjim",
+      "cat": "Food",
+      "dur": 2,
+      "cost": 500,
+      "desc": "Bebinca, poi and filter coffee crawl.",
+      "slot": "E",
+      "setting": "indoor",
+      "ref": "Panjim café hopping",
+      "source": "curated"
+    }
+  ],
+  "Coorg": [
+    {
+      "name": "Abbey Falls walk",
+      "loc": "Madikeri",
+      "cat": "Nature",
+      "dur": 1.5,
+      "cost": 50,
+      "desc": "Short trail through coffee and spice estates.",
+      "slot": "M",
+      "setting": "outdoor",
+      "ref": "Abbey Falls walk",
+      "source": "curated",
+      "coords": [
+        12.4527,
+        75.7185
+      ]
+    },
+    {
+      "name": "Coffee plantation tour",
+      "loc": "Chettalli",
+      "cat": "Culture",
+      "dur": 2,
+      "cost": 400,
+      "desc": "From berry to cup with a local planter.",
+      "slot": "M",
+      "setting": "both",
+      "ref": "Coffee plantation tour",
+      "source": "curated"
+    },
+    {
+      "name": "Dubare elephant camp",
+      "loc": "Dubare",
+      "cat": "Adventure",
+      "dur": 3,
+      "cost": 600,
+      "desc": "River crossing and elephant bathing time.",
+      "slot": "M",
+      "setting": "outdoor",
+      "ref": "Dubare elephant camp",
+      "source": "curated",
+      "coords": [
+        12.3993,
+        75.934
+      ]
+    },
+    {
+      "name": "Namdroling Monastery",
+      "loc": "Bylakuppe",
+      "cat": "Culture",
+      "dur": 2,
+      "cost": 0,
+      "desc": "Golden temple of the Tibetan settlement.",
+      "slot": "A",
+      "setting": "indoor",
+      "ref": "Namdroling Monastery",
+      "source": "curated",
+      "coords": [
+        12.4989,
+        75.9644
+      ]
+    },
+    {
+      "name": "Pandi curry local lunch",
+      "loc": "Madikeri",
+      "cat": "Food",
+      "dur": 1.5,
+      "cost": 450,
+      "desc": "Kodava pork curry with akki rotti.",
+      "slot": "A",
+      "setting": "indoor",
+      "ref": "Pandi curry local lunch",
+      "source": "curated"
+    },
+    {
+      "name": "Iruppu Falls trek",
+      "loc": "Brahmagiri foothills",
+      "cat": "Adventure",
+      "dur": 3,
+      "cost": 300,
+      "desc": "Forest trail to a sacred waterfall.",
+      "slot": "A",
+      "setting": "outdoor",
+      "ref": "Iruppu Falls trek",
+      "source": "curated"
+    },
+    {
+      "name": "Madikeri Fort",
+      "loc": "Madikeri",
+      "cat": "Culture",
+      "dur": 1,
+      "cost": 30,
+      "desc": "Fort, museum and church in the town centre.",
+      "slot": "A",
+      "setting": "both",
+      "ref": "Madikeri Fort",
+      "source": "curated",
+      "coords": [
+        12.4244,
+        75.7382
+      ]
+    },
+    {
+      "name": "Raja’s Seat sunset",
+      "loc": "Madikeri",
+      "cat": "Nature",
+      "dur": 1,
+      "cost": 20,
+      "desc": "Garden viewpoint over the Western Ghats.",
+      "slot": "E",
+      "setting": "outdoor",
+      "ref": "Raja’s Seat sunset",
+      "source": "curated",
+      "coords": [
+        12.4208,
+        75.7396
+      ]
+    },
+    {
+      "name": "Homestay bonfire & stargazing",
+      "loc": "Your stay",
+      "cat": "Leisure",
+      "dur": 2,
+      "cost": 300,
+      "desc": "Ask your homestay about a bonfire and stargazing.",
+      "slot": "E",
+      "setting": "both",
+      "ref": "Homestay bonfire & stargazing",
+      "source": "curated"
+    }
+  ]
+}

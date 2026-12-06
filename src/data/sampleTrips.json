@@ -1,0 +1,643 @@
+[
+  {
+    "from": "Delhi",
+    "dest": "Manali",
+    "days": 4,
+    "budget": 36000,
+    "trav": 2,
+    "date": "",
+    "style": "Adventure",
+    "stay": "Comfort",
+    "interests": [
+      "trekking",
+      "photography",
+      "nature"
+    ],
+    "id": "sample-manali",
+    "name": "4-day Manali adventure trip",
+    "tier": 1,
+    "tr": 3200,
+    "orig": 36000,
+    "acts": [
+      {
+        "name": "Morning photography walk",
+        "loc": "Manali",
+        "cat": "Nature",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1 hours, matches trekking, photography, nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-manali-1",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Self-guided nature sketching",
+        "loc": "Manali",
+        "cat": "Nature",
+        "dur": 1.5,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1.5 hours, matches trekking, photography, nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-2",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Beas riverside sunset",
+        "loc": "Manali",
+        "cat": "Nature",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "Golden hour on the riverbank.",
+        "slot": "E",
+        "setting": "outdoor",
+        "source": "curated",
+        "ref": "Beas riverside sunset",
+        "reason": "Fits the evening slot with an estimated 1 hours, matches trekking, photography, nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-3",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Look for an indoor climbing session",
+        "loc": "Manali",
+        "cat": "Adventure",
+        "dur": 1.5,
+        "cost": 650,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1.5 hours, matches trekking, fits the travel style or requested focus, offers an indoor option for sample rain, adds a category absent from the scored itinerary.",
+        "id": "sample-manali-4",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Explore regional history with a self-guided reading session",
+        "loc": "Manali",
+        "cat": "Culture",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1 hours, matches photography, offers an indoor option for sample rain, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-manali-5",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Read about local stories",
+        "loc": "Manali",
+        "cat": "Culture",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 1 hours, matches photography, offers an indoor option for sample rain, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-6",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Self-guided garden walk",
+        "loc": "Manali",
+        "cat": "Nature",
+        "dur": 1.5,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1.5 hours, matches trekking, photography, nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-7",
+        "day": 3,
+        "lock": false
+      },
+      {
+        "name": "Golden-hour photography walk",
+        "loc": "Manali",
+        "cat": "Nature",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1 hours, matches trekking, photography, nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-8",
+        "day": 3,
+        "lock": false
+      },
+      {
+        "name": "Explore a public walking trail",
+        "loc": "Manali",
+        "cat": "Adventure",
+        "dur": 2.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 2 hours, matches trekking, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-9",
+        "day": 3,
+        "lock": false
+      },
+      {
+        "name": "Self-guided walking loop",
+        "loc": "Manali",
+        "cat": "Adventure",
+        "dur": 2.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 2 hours, matches trekking, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-10",
+        "day": 4,
+        "lock": false
+      },
+      {
+        "name": "Jogini Falls trek",
+        "loc": "Vashisht trail",
+        "cat": "Adventure",
+        "dur": 3.0,
+        "cost": 200,
+        "desc": "A forest trek to a waterfall. Check trail conditions locally.",
+        "slot": "A",
+        "setting": "outdoor",
+        "source": "curated",
+        "ref": "Jogini Falls trek",
+        "reason": "Fits the afternoon slot with an estimated 3 hours, matches trekking, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-manali-11",
+        "day": 4,
+        "lock": false
+      },
+      {
+        "name": "Look for a guided morning nature walk",
+        "loc": "Manali",
+        "cat": "Adventure",
+        "dur": 3.0,
+        "cost": 600,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 3 hours, matches trekking, fits the travel style or requested focus.",
+        "id": "sample-manali-12",
+        "day": 4,
+        "lock": false
+      }
+    ],
+    "keepStay": false,
+    "dec": [
+      "Transportation uses an illustrative example for this city pair."
+    ],
+    "expense": {
+      "c": {
+        "Transportation": 6400,
+        "Accommodation": 7200,
+        "Food": 8000,
+        "Activities": 2900,
+        "Local transport": 2000,
+        "Miscellaneous": 1325
+      },
+      "total": 27825,
+      "daily": [
+        4900,
+        6200,
+        4900,
+        4100
+      ],
+      "fixed": 7725,
+      "rem": 8175,
+      "nights": 3,
+      "rooms": 1,
+      "nightlyRate": 2400
+    },
+    "insights": [
+      "12 of 12 activities match the selected interests (trekking, photography, nature). Travel style is adventure.",
+      "Food is the largest estimated expense at INR 8,000 of INR 27,825 against a budget of INR 36,000.",
+      "Sample rain on Day 2. Outdoor activities on that day: 0.",
+      "Transportation uses an illustrative example for this city pair."
+    ],
+    "weather": [
+      {
+        "day": 1,
+        "temp": 13,
+        "cond": "Mostly sunny",
+        "rain": 10,
+        "sample": true
+      },
+      {
+        "day": 2,
+        "temp": 11,
+        "cond": "Rain showers",
+        "rain": 70,
+        "sample": true
+      },
+      {
+        "day": 3,
+        "temp": 12,
+        "cond": "Mostly sunny",
+        "rain": 10,
+        "sample": true
+      },
+      {
+        "day": 4,
+        "temp": 13,
+        "cond": "Partly cloudy",
+        "rain": 25,
+        "sample": true
+      }
+    ]
+  },
+  {
+    "from": "Mumbai",
+    "dest": "Goa",
+    "days": 3,
+    "budget": 26000,
+    "trav": 2,
+    "date": "",
+    "style": "Relaxation",
+    "stay": "Comfort",
+    "interests": [
+      "food",
+      "nature",
+      "shopping"
+    ],
+    "id": "sample-goa",
+    "name": "3-day Goa relaxation trip",
+    "tier": 1,
+    "tr": 3800,
+    "orig": 26000,
+    "acts": [
+      {
+        "name": "Morning photography walk",
+        "loc": "Goa",
+        "cat": "Nature",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1 hours, matches nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-goa-1",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Self-guided nature sketching",
+        "loc": "Goa",
+        "cat": "Nature",
+        "dur": 1.5,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1.5 hours, matches nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-goa-2",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Sunset at Chapora Fort",
+        "loc": "Vagator",
+        "cat": "Nature",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "Cliff-top view of the coast.",
+        "slot": "E",
+        "setting": "outdoor",
+        "source": "curated",
+        "coords": [
+          15.605,
+          73.7367
+        ],
+        "ref": "Sunset at Chapora Fort",
+        "reason": "Fits the evening slot with an estimated 1 hours, matches nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-goa-3",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Indoor reading break",
+        "loc": "Goa",
+        "cat": "Leisure",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1 hours, fits the travel style or requested focus, offers an indoor option for sample rain, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-goa-4",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Look for a regional lunch",
+        "loc": "Goa",
+        "cat": "Food",
+        "dur": 1.5,
+        "cost": 350,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1.5 hours, matches food, offers an indoor option for sample rain, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-goa-5",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Indoor rest and reading",
+        "loc": "Goa",
+        "cat": "Leisure",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 1 hours, fits the travel style or requested focus, offers an indoor option for sample rain, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-goa-6",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Self-guided garden walk",
+        "loc": "Goa",
+        "cat": "Nature",
+        "dur": 1.5,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1.5 hours, matches nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-goa-7",
+        "day": 3,
+        "lock": false
+      },
+      {
+        "name": "Browse a local shopping area",
+        "loc": "Goa",
+        "cat": "Shopping",
+        "dur": 1.5,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "both",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1.5 hours, matches shopping, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-goa-8",
+        "day": 3,
+        "lock": false
+      },
+      {
+        "name": "Golden-hour photography walk",
+        "loc": "Goa",
+        "cat": "Nature",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "outdoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 1 hours, matches nature, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-goa-9",
+        "day": 3,
+        "lock": false
+      }
+    ],
+    "keepStay": false,
+    "dec": [
+      "Transportation uses an illustrative example for this city pair."
+    ],
+    "expense": {
+      "c": {
+        "Transportation": 7600,
+        "Accommodation": 4800,
+        "Food": 6033,
+        "Activities": 0,
+        "Local transport": 1500,
+        "Miscellaneous": 997
+      },
+      "total": 20930,
+      "daily": [
+        4900,
+        4933,
+        2500
+      ],
+      "fixed": 8597,
+      "rem": 5070,
+      "nights": 2,
+      "rooms": 1,
+      "nightlyRate": 2400
+    },
+    "insights": [
+      "7 of 9 activities match the selected interests (food, nature, shopping). Travel style is relaxation.",
+      "Transportation is the largest estimated expense at INR 7,600 of INR 20,930 against a budget of INR 26,000.",
+      "Sample rain on Day 2. Outdoor activities on that day: 0.",
+      "Transportation uses an illustrative example for this city pair."
+    ],
+    "weather": [
+      {
+        "day": 1,
+        "temp": 32,
+        "cond": "Mostly sunny",
+        "rain": 10,
+        "sample": true
+      },
+      {
+        "day": 2,
+        "temp": 30,
+        "cond": "Rain showers",
+        "rain": 70,
+        "sample": true
+      },
+      {
+        "day": 3,
+        "temp": 31,
+        "cond": "Mostly sunny",
+        "rain": 10,
+        "sample": true
+      }
+    ]
+  },
+  {
+    "from": "Bengaluru",
+    "dest": "Coorg",
+    "days": 2,
+    "budget": 15000,
+    "trav": 2,
+    "date": "",
+    "style": "Cultural",
+    "stay": "Budget",
+    "interests": [
+      "nature",
+      "local experiences",
+      "food"
+    ],
+    "id": "sample-coorg",
+    "name": "2-day Coorg cultural trip",
+    "tier": 0,
+    "tr": 2200,
+    "orig": 15000,
+    "acts": [
+      {
+        "name": "Look for a regional breakfast",
+        "loc": "Coorg",
+        "cat": "Food",
+        "dur": 1.0,
+        "cost": 300,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1 hours, matches local experiences, food, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-coorg-1",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Look for a regional lunch",
+        "loc": "Coorg",
+        "cat": "Food",
+        "dur": 1.5,
+        "cost": 350,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "A",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the afternoon slot with an estimated 1.5 hours, matches local experiences, food, fits the travel style or requested focus.",
+        "id": "sample-coorg-2",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Read about local stories",
+        "loc": "Coorg",
+        "cat": "Culture",
+        "dur": 1.0,
+        "cost": 0,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 1 hours, matches local experiences, fits the travel style or requested focus, uses at most a quarter of the per-slot budget allowance, adds a category absent from the scored itinerary.",
+        "id": "sample-coorg-3",
+        "day": 1,
+        "lock": false
+      },
+      {
+        "name": "Look for an indoor heritage exhibition",
+        "loc": "Coorg",
+        "cat": "Culture",
+        "dur": 1.5,
+        "cost": 150,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "M",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the morning slot with an estimated 1.5 hours, matches local experiences, fits the travel style or requested focus, offers an indoor option for sample rain, uses at most a quarter of the per-slot budget allowance.",
+        "id": "sample-coorg-4",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Pandi curry local lunch",
+        "loc": "Madikeri",
+        "cat": "Food",
+        "dur": 1.5,
+        "cost": 450,
+        "desc": "Kodava pork curry with akki rotti.",
+        "slot": "A",
+        "setting": "indoor",
+        "source": "curated",
+        "ref": "Pandi curry local lunch",
+        "reason": "Fits the afternoon slot with an estimated 1.5 hours, matches local experiences, food, fits the travel style or requested focus, offers an indoor option for sample rain.",
+        "id": "sample-coorg-5",
+        "day": 2,
+        "lock": false
+      },
+      {
+        "name": "Look for a regional dinner",
+        "loc": "Coorg",
+        "cat": "Food",
+        "dur": 1.5,
+        "cost": 500,
+        "desc": "General suggestion. Choose a suitable local option and check access, conditions and any fees.",
+        "slot": "E",
+        "setting": "indoor",
+        "source": "generic",
+        "reason": "Fits the evening slot with an estimated 1.5 hours, matches local experiences, food, fits the travel style or requested focus, offers an indoor option for sample rain.",
+        "id": "sample-coorg-6",
+        "day": 2,
+        "lock": false
+      }
+    ],
+    "keepStay": false,
+    "dec": [
+      "Transportation uses an illustrative example for this city pair."
+    ],
+    "expense": {
+      "c": {
+        "Transportation": 4400,
+        "Accommodation": 900,
+        "Food": 4134,
+        "Activities": 300,
+        "Local transport": 1000,
+        "Miscellaneous": 537
+      },
+      "total": 11271,
+      "daily": [
+        3167,
+        3167
+      ],
+      "fixed": 4937,
+      "rem": 3729,
+      "nights": 1,
+      "rooms": 1,
+      "nightlyRate": 900
+    },
+    "insights": [
+      "6 of 6 activities match the selected interests (nature, local experiences, food). Travel style is cultural.",
+      "Transportation is the largest estimated expense at INR 4,400 of INR 11,271 against a budget of INR 15,000.",
+      "Sample rain on Day 2. Outdoor activities on that day: 0.",
+      "Transportation uses an illustrative example for this city pair."
+    ],
+    "weather": [
+      {
+        "day": 1,
+        "temp": 23,
+        "cond": "Mostly sunny",
+        "rain": 10,
+        "sample": true
+      },
+      {
+        "day": 2,
+        "temp": 21,
+        "cond": "Rain showers",
+        "rain": 70,
+        "sample": true
+      }
+    ]
+  }
+]
