@@ -22,11 +22,11 @@ export function createRemotePlanner(baseUrl:string):PlannerApi {
   try {
    response=await fetch(`${base}/api/${path}`,{
     method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body),
-    signal:AbortSignal.timeout(30_000),
+    signal:AbortSignal.timeout(90_000),
    })
   } catch (error) {
    const timedOut=error instanceof Error&&error.name==='TimeoutError'
-   throw new Error(timedOut?'The Python planner timed out. Please try again.':`Could not reach the Python planner at ${base}. Check that the backend is running.`)
+   throw new Error(timedOut?'The Python planner took too long to respond. It may be waking from inactivity; please try again.':`Could not reach the Python planner at ${base}. Check that the backend is running.`)
   }
   if (!response.ok) {
    const detail=await response.json().catch(()=>null) as {error?:string;issues?:{path:(string|number)[];message:string}[]}|null
@@ -47,7 +47,7 @@ export function createRemotePlanner(baseUrl:string):PlannerApi {
   getWeather:({dest,date},day)=>post<Weather>('weather',{dest,date,day}),
   adjustWeather:(trip,day)=>modify(trip,{action:'weather_adjust',day}),
   async assistantMode(){
-   const response=await fetch(`${base}/health`,{signal:AbortSignal.timeout(5000)})
+   const response=await fetch(`${base}/health`,{signal:AbortSignal.timeout(15_000)})
    if(!response.ok)throw new Error('Assistant status unavailable.')
    const result=await response.json()
    return result.assistant==='groq'?'groq':'rules'

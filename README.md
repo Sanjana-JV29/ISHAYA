@@ -29,6 +29,16 @@ Open [ISHAYA](http://localhost:5173). The root `.env.example` sets `VITE_PLANNER
 
 FastAPI serves [interactive API documentation](http://127.0.0.1:8000/docs) and its [OpenAPI schema](http://127.0.0.1:8000/openapi.json). The backend accepts only the frontend origins listed in `PLANNER_CORS_ORIGINS`. The defaults cover localhost and 127.0.0.1 on Vite dev port 5173 and preview port 4173. Add the exact frontend origin if you use another host or port.
 
+## Production frontend deployment
+
+The production frontend is [https://sanjana-jv29.github.io/ISHAYA/](https://sanjana-jv29.github.io/ISHAYA/) and uses the Render API at [https://ishaya.onrender.com](https://ishaya.onrender.com). Production builds use the `/ISHAYA/` base path; local Vite development continues to use `/`.
+
+The GitHub Actions workflow at `.github/workflows/deploy.yml` runs on pushes to `main` and can also be started with **Actions → Deploy to GitHub Pages → Run workflow**. It installs the locked npm dependencies, runs the frontend tests and production build, uploads `dist/` as a Pages artifact, then deploys it. In the repository's **Settings → Pages**, select **GitHub Actions** as the build and deployment source.
+
+The workflow sets `VITE_PLANNER_MODE=remote` and `VITE_API_BASE_URL=https://ishaya.onrender.com` for the production build. These are public frontend settings, not secrets; API keys must remain in the backend's Render environment and must never be added to `VITE_*` variables. Ensure the Render `PLANNER_CORS_ORIGINS` setting includes the origin `https://sanjana-jv29.github.io` (without the `/ISHAYA/` path).
+
+Render may take time to wake after inactivity. Remote planner requests allow up to 90 seconds, then show an error instead of silently changing to demo planning. Existing browser-saved trips remain available if the backend is offline. To use the offline browser demo locally, set `VITE_PLANNER_MODE=local` in `.env` and restart Vite; production remains in remote mode.
+
 ## Architecture
 
 | Layer | Responsibilities |
